@@ -40,6 +40,8 @@ grails> create-controller Greeting
 
 greeging/grails-app/controllers/greeting/GreetingController.groovy ができるので、以下のように編集
 
+__参考 https://github.com/rahulsom/swaggydoc__
+
 ```
 package greeting
 
