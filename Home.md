@@ -5,7 +5,7 @@ https://grails.org/download.html から grails-3.1.6.zip をダウンロード�
 ##. Create App
 
 ```
-$ grails create-app greeting --profile rest-api
+$ grails create-app greeting --profile=rest-api
 ```
 
 ##. Create Domain Class
